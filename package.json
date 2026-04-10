@@ -1,0 +1,14 @@
+{
+  "name": "ph-schools-dataset",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Canonical dataset repository for ph-schools and other language libraries.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "meta:update": "node ./scripts/update-meta.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

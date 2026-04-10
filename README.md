@@ -22,3 +22,30 @@ Example (`v1.0.0`):
 ## Metadata
 
 See `dataset-meta.json` for checksum and version metadata.
+
+## Update Metadata
+
+This repo includes a helper script to update metadata automatically from the JSON file:
+
+```bash
+npm run meta:update -- v1.0.1
+```
+
+What it updates in `dataset-meta.json`:
+
+- `recordCount` (from parsed JSON length)
+- `sha256` (file checksum)
+- `publishedDate` (today)
+- `dataVersion` (from argument; keeps current value if omitted)
+
+Example release flow:
+
+```bash
+# after editing schools_masterlist_2020_2021.json
+npm run meta:update -- v1.0.1
+git add .
+git commit -m "chore: dataset release v1.0.1"
+git tag v1.0.1
+git push
+git push --tags
+```
