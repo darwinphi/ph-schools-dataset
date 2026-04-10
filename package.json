@@ -6,7 +6,8 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "meta:update": "node ./scripts/update-meta.mjs"
+    "meta:update": "node ./scripts/update-meta.mjs",
+    "check:data": "node ./scripts/check-data.mjs"
   },
   "engines": {
     "node": ">=18"
